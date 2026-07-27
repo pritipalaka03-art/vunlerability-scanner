@@ -2,17 +2,25 @@
 "Mini Vulnerability Scanner script built for Thiranex Internship".
 # Mini Vulnerability Scanner
 
-A Python-based network and web application security scanner built as part of the **Thiranex Internship**.
+
+A simple network and web security scanner built for the Thiranex Internship using Python.
 
 ## Features
-- **Port Scanner:** Checks common open ports (21, 22, 80, 443, etc.) using socket connections.
-- **Header Vulnerability Check:** Identifies missing HTTP security headers like `X-Frame-Options` and `Content-Security-Policy`.
-- **Banner Grabbing:** Extracts server version information from HTTP response headers.
-- **Report Generation:** Saves findings into a timestamped `.txt` report file automatically.
+- Port Scanning
+- Security Header Inspection
+- Automatic Report Generation
 
 ## How to Run
+```bash
+pip install requests
+python scanner.py
+*Commit changes...** at the top right to save.
 
-1. Clone or download this repository.
-2. Install dependencies:
-   ```bash
-   pip install requests
+---
+
+## Step 4: Copy Your Link to Submit
+
+Look at your browser's address bar at the very top. Copy the full link—it will look like this:
+
+```text
+https://github.com/your-username/vulnerability-scanner
